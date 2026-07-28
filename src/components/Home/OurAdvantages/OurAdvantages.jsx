@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import './OurAdvantages.css';
 
 const OurAdvantages = () => {
-  // Track active/selected advantage card for interactive details view
+  
   const [activeCard, setActiveCard] = useState(null);
 
   const advantages = [

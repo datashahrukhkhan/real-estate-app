@@ -1,4 +1,4 @@
-// Announcement Bar Start
+//? Announcement Bar Start
 
 import React from 'react'
 import './AnnouncementBar.css'

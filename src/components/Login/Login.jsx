@@ -1,16 +1,3 @@
-// import React from 'react'
-
-
-// const Login = () => {
-//   return (
-//     <>
-//       <Navbar/>
-//       <h1>Login</h1>
-//     </>
-//   )
-// }
-
-// export default Login
 
 
 import React, { useState } from "react";

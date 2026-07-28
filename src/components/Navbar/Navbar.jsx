@@ -52,11 +52,11 @@ const Navbar = () => {
                             Login
                         </Link>
 
-                        <button className="register-btn">
+                        {/* <button className="register-btn">Register</button> */}
 
+                        <Link to="/register" className="register-btn">
                             Register
-
-                        </button>
+                        </Link>
 
                     </div>
 

@@ -19,8 +19,7 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitted(true);
-    // Yahan aap backend API call ya email service integrate kar sakte hain
-  };
+    };
 
   return (
     <div className="contact-page">
