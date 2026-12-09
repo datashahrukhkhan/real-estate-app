@@ -22,7 +22,7 @@ const properties = [
     beds: '2 Beds',
     baths: '2 Baths',
     sqft: '1200 sqft',
-    image: '/src/assets/images/img2.jpg',
+    image: 'https://www.qualcondreams.com/in/wp-content/uploads/2019/10/Houses-In-India01.jpg',
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const properties = [
     beds: '5 Beds',
     baths: '4 Baths',
     sqft: '3100 sqft',
-    image: '/src/assets/images/img4.jpg',
+    image: 'https://img.jamesedition.com/listing_images/2026/07/21/16/02/50/e2b341ab-13e3-4081-b0e7-407cd6cc33f3/je/760x470xc.jpg',
   },
 ];
 
