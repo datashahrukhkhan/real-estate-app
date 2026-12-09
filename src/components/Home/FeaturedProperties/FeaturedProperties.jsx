@@ -11,7 +11,7 @@ const properties = [
     beds: '4 Beds',
     baths: '3 Baths',
     sqft: '2400 sqft',
-    image: '/src/assets/images/img3.jpg',
+    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80',
   },
   {
     id: 2,
