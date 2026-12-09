@@ -13,11 +13,11 @@ const Testimonials = () => {
   const testimonials = [
     {
       id: 1,
-      name: 'Rahul Sharma',
+      name: 'Suman Soni',
       role: 'Bought a Villa in Jaipur',
       comment: 'EstateHub made finding my dream home so easy! Zero brokerage and direct owner chat saved me lakhs of rupees. Highly recommended!',
       rating: 5,
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80'
+      avatar: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWp7N3AYh2qGSMW2TiiQISnjNnjYUcecwgbl-jUc_eAkb__idsyCUWvbU&s=10'
     },
     {
       id: 2,
@@ -25,11 +25,11 @@ const Testimonials = () => {
       role: 'Rented Apartment in Delhi',
       comment: 'The property verification is 100% genuine. No fake listings or spam calls unlike other broker platforms. Amazing experience!',
       rating: 5,
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80'
+      avatar: 'https://www.shutterstock.com/image-photo/house-ownership-young-indian-couple-260nw-2445867679.jpg'
     },
     {
       id: 3,
-      name: 'Amit Patel',
+      name: 'Amit Shrma',
       role: 'Sold Property in Mumbai',
       comment: 'Listing my property took less than 2 minutes, and I got verified buyer leads within a week. Truly a seamless platform!',
       rating: 4.5,
