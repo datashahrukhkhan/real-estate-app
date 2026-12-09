@@ -122,10 +122,10 @@ const Hero = () => {
                         <div className="clean-visual-card">
                             <div className="image-container">
                                 <img
-                                    // src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
+                                     src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
                                     // alt="Modern Architecture" 
 
-                                    src="/src/assets/images/img1.jpg"
+                                    {/* src="/src/assets/images/img1.jpg" */}
                                     alt="Luxury House"
                                 />
                                 <button
