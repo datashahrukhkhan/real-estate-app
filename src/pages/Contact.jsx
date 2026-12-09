@@ -50,7 +50,7 @@ const Contact = () => {
               <span className="info-icon">📞</span>
               <div>
                 <h4>Phone Number</h4>
-                <p>+91 98765 43210 / +91 01234 56789</p>
+                <p>+91 77370 32447 / +91 98765 43210</p>
               </div>
             </div>
 
